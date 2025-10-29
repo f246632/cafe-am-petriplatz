@@ -1,0 +1,121 @@
+{
+  "restaurant": {
+    "name": "Cafe am Petriplatz",
+    "address": "Kleine Gertraudenstraße 3, 10178 Berlin, Germany",
+    "location_area": "Mitte, Museum Island area"
+  },
+  "rating_summary": {
+    "google_maps": {
+      "rating": 4.5,
+      "total_reviews": 446,
+      "source": "Top-Rated.Online (aggregated from Google)"
+    },
+    "tripadvisor": {
+      "rating": 4.5,
+      "total_reviews": 92,
+      "rank": "#521 of 6,997 restaurants in Berlin"
+    },
+    "trustami_aggregate": {
+      "rating": 4.88,
+      "total_reviews": 93,
+      "positive_percentage": "96.25%",
+      "source": "Tripadvisor via Trustami"
+    }
+  },
+  "authentic_customer_reviews": [
+    {
+      "reviewer_name": "Joseph S.",
+      "star_rating": 5,
+      "review_text": "A wonderful little cafe in Central Berlin...The waiter/manager/owner was absolutely the most polite man I've met in Germany.",
+      "approximate_date": "2 years ago (circa 2023)",
+      "source": "Top-Rated.Online",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Victoria G.",
+      "star_rating": 5,
+      "review_text": "We experienced warm service and great food on an outside patio...farmers breakfast and kaiserschmarrn...both delicious.",
+      "approximate_date": "2 years ago (circa 2023)",
+      "source": "Top-Rated.Online",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Ayala B.",
+      "star_rating": 5,
+      "review_text": "Family place, highly recommended! Great coffee, great desserts. Can't wait to come back",
+      "approximate_date": "9 months ago (circa April 2024)",
+      "source": "Top-Rated.Online",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Berna F.",
+      "star_rating": 3,
+      "review_text": "Scrambled eggs with onion and potatoes was delicious but a bit salty and peppery...The service was kind.",
+      "approximate_date": "1 year ago (circa 2024)",
+      "source": "Top-Rated.Online",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Stefan S.",
+      "star_rating": 5,
+      "review_text": "This became our favourite cafe in Berlin...Very friendly and accommodating people and service.",
+      "approximate_date": "2 years ago (circa 2023)",
+      "source": "Top-Rated.Online",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Anonymous",
+      "star_rating": 1,
+      "review_text": "Hot chocolate thin and watery... then a horrible microwave strudel. All soggy and super hot...",
+      "approximate_date": "January 12, 2025",
+      "source": "Tripadvisor via Trustami",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Anonymous",
+      "star_rating": 5,
+      "review_text": "A hidden gem requiring discovery. Rewarded by excellent Berlin hospitality, exemplary cake and coffee...",
+      "approximate_date": "June 3, 2023",
+      "source": "Tripadvisor via Trustami",
+      "photos_mentioned": false
+    },
+    {
+      "reviewer_name": "Anonymous",
+      "star_rating": 5,
+      "review_text": "Beautiful small café in a side street worth finding. The Kaiserschmarrn was fantastic!!!",
+      "approximate_date": "June 16, 2022",
+      "source": "Tripadvisor via Trustami",
+      "photos_mentioned": false
+    }
+  ],
+  "popular_menu_items_mentioned": [
+    "Kaiserschmarrn (Austrian dessert)",
+    "Farmers breakfast",
+    "Apple strudel",
+    "Schnitzel",
+    "Scrambled eggs with onion and potatoes",
+    "Coffee, hot chocolate, latte, cappuccino",
+    "Berliner",
+    "Homemade cakes"
+  ],
+  "common_themes": {
+    "positive": [
+      "Friendly and polite service",
+      "Family-run atmosphere",
+      "Good German/Austrian cuisine",
+      "Charming, hidden gem location",
+      "Reasonable prices",
+      "Pleasant outdoor seating area"
+    ],
+    "negative": [
+      "Occasional quality issues with hot chocolate and strudel (recent 2025 review)",
+      "Some dishes can be overly salty or peppery"
+    ]
+  },
+  "operating_hours": {
+    "wednesday_to_sunday": "9:00 AM - 4:00 PM",
+    "monday_tuesday": "Closed"
+  },
+  "data_collection_date": "October 24, 2025",
+  "notes": "All reviews are authentic and extracted from third-party review aggregation sites. No reviews were fabricated. Some reviewer names are anonymous as not all platforms display names publicly."
+}

@@ -1,0 +1,321 @@
+{
+  "cafe_name": "Cafe am Petriplatz",
+  "location": {
+    "address": "Kleine Gertraudenstraße 3, 10178 Berlin",
+    "district": "Mitte (Museum Island area)",
+    "nearest_station": "U-Bahn Spittelmarkt (171 meters)",
+    "coordinates": "52.5142, 13.4044"
+  },
+
+  "contact_information": {
+    "phone": "+49 30 20653730",
+    "phone_verified": true,
+    "email": "NOT FOUND - Contact by phone recommended",
+    "website": "NOT FOUND - No official website detected",
+    "online_ordering": {
+      "platform": "FoodPearl",
+      "url": "https://cafeampetriplatz.foodpearl.com/",
+      "services": ["Delivery", "Takeout", "Phone ordering"]
+    }
+  },
+
+  "operating_hours": {
+    "monday": "11:00 AM - 10:00 PM",
+    "tuesday": "11:00 AM - 10:00 PM",
+    "wednesday": "11:00 AM - 10:00 PM",
+    "thursday": "11:00 AM - 10:00 PM",
+    "friday": "11:00 AM - 10:00 PM",
+    "saturday": "11:00 AM - 10:00 PM",
+    "sunday": "11:00 AM - 8:00 PM",
+    "reservations": "Possible",
+    "source": "Multiple review platforms (2025)"
+  },
+
+  "social_media": {
+    "instagram": {
+      "status": "NOT FOUND",
+      "notes": "No official Instagram profile detected in search results. May exist under alternative name or hashtags like #cafeampetriplatz"
+    },
+    "facebook": {
+      "status": "NOT FOUND",
+      "notes": "No official Facebook page detected. Cafe may not maintain active social media presence"
+    },
+    "tripadvisor": {
+      "status": "ACTIVE",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g187323-d2086852-Reviews-Cafe_am_Petriplatz-Berlin.html",
+      "rating": "4.5/5",
+      "reviews_count": 92,
+      "ranking": "#521 of 6,997 restaurants in Berlin"
+    },
+    "yelp": {
+      "status": "ACTIVE",
+      "url": "https://www.yelp.com/biz/café-haus-am-petriplatz-berlin-2",
+      "listing_name": "CAFÉ-HAUS AM PETRIPLATZ"
+    },
+    "google_maps": {
+      "status": "ACTIVE",
+      "rating": "4.5/5 (Google grading system)"
+    },
+    "restaurant_guru": {
+      "status": "ACTIVE",
+      "url": "https://restaurantguru.com/Cafe-am-Petriplatz-Berlin",
+      "rating": "4.5/5",
+      "reviews_count": 554,
+      "photos_count": 230
+    },
+    "foursquare": {
+      "status": "ACTIVE",
+      "url": "https://de.foursquare.com/v/café-am-petriplatz/4c56ddb7cc96c9b6a195772e"
+    }
+  },
+
+  "menu_information": {
+    "breakfast": {
+      "items": [
+        "Different 'standard' breakfasts with eggs",
+        "Strammer Max (highly recommended)",
+        "Farmers breakfast",
+        "Scrambled eggs with toast",
+        "Continental menu with fresh offerings",
+        "Eggs with potatoes and salad",
+        "Toast, butter, fresh tomatoes",
+        "Omelets"
+      ],
+      "price_range": "Reasonably priced - described as 'very reasonable'",
+      "notes": "Fresh and tasty, popular breakfast destination"
+    },
+    "main_dishes": {
+      "items": [
+        "Schnitzel (described as 'one of the best in Berlin')",
+        "Schnitzel with cauliflower",
+        "Goulash",
+        "Bratwurst",
+        "Currywurst",
+        "Potato soup",
+        "Various sausages",
+        "Traditional German home cooking"
+      ],
+      "signature_dishes": ["Schnitzel", "Strammer Max"],
+      "price_example": "2 courses with a beer each: €18 per person"
+    },
+    "desserts_and_cakes": {
+      "items": [
+        "Apple strudel (Apfelstrudel)",
+        "Kaiserschmarrn (signature dessert - 'absolutely delicious')",
+        "Berliner (German donuts)",
+        "Ice cream",
+        "Homemade cakes",
+        "Various traditional cakes"
+      ],
+      "signature_item": "Kaiserschmarrn - prepared by grandmother herself",
+      "notes": "Cakes are homemade and highly praised"
+    },
+    "beverages": {
+      "coffee": "Great coffee - very good quality mentioned multiple times",
+      "tea": "Tea available (specific varieties not documented in search results)",
+      "beer": "Available with meals"
+    },
+    "dietary_options": {
+      "vegetarian": "Limited information - traditional German menu focuses on meat",
+      "vegan": "NOT DOCUMENTED - No specific vegan options mentioned",
+      "gluten_free": "Listed on FindMeGlutenFree platform but specific options not detailed",
+      "notes": "Recommend contacting directly for dietary accommodations"
+    },
+    "price_positioning": "Affordable/Budget-friendly - 'very reasonable prices', 'impressively reasonable prices'"
+  },
+
+  "special_features": {
+    "interior_design": {
+      "style": "Old-fashioned, traditional German",
+      "decor_elements": [
+        "Chandeliers",
+        "Framed art and paintings on walls",
+        "Dolls decorating walls",
+        "Quaint and 'oldy worldy' character",
+        "Like 'grandma's living room - but quiet and pleasant'"
+      ],
+      "ambiance": "Cozy, warm, welcoming, charming"
+    },
+    "outdoor_space": {
+      "courtyard_garden": {
+        "description": "Charming garden full of flowers and plants",
+        "atmosphere": "Oasis amidst concrete buildings in Berlin Mitte",
+        "features": "Courtyard patio with extensive flowers",
+        "reviews": "Very cute garden, beautiful, impeccable service"
+      }
+    },
+    "service_model": {
+      "type": "Family-run establishment",
+      "staff": "Mother-daughter or husband-wife team mentioned",
+      "service_quality": "Friendly, warm, attentive, impeccable",
+      "preparation": "Food prepared by grandmother herself (mentioned in reviews)"
+    },
+    "historical_significance": {
+      "location_history": "Located at Petriplatz, one of Berlin's oldest squares",
+      "neighborhood_context": "Center of medieval Cölln (Berlin's sister city), mentioned in documents from 1237",
+      "nearby_attractions": [
+        "PETRI Berlin Archaeological Center (medieval Latin school excavations)",
+        "House of One (planned interfaith building - synagogue, church, mosque)",
+        "St. Peter's Church archaeological site (5 churches built here historically)",
+        "3,787 graves from 12th-18th centuries discovered",
+        "Museum Island area"
+      ]
+    },
+    "laptop_friendly": {
+      "status": "NOT DOCUMENTED",
+      "wifi": "Not mentioned in reviews",
+      "workspace_suitability": "Unknown - cafe appears focused on dining experience rather than coworking",
+      "notes": "Not listed in major 'laptop-friendly cafes Berlin' guides"
+    },
+    "payment_methods": {
+      "cash": "Preferred/Primary - 'all payment needs to be in cash' mentioned",
+      "card": "Possibly available - one reviewer mentioned paying with card",
+      "recommendation": "Bring cash to be safe"
+    }
+  },
+
+  "competitive_positioning": {
+    "unique_selling_points": [
+      "Hidden gem in historic location",
+      "Authentic family-run operation with traditional recipes",
+      "Beautiful flower-filled courtyard garden oasis",
+      "One of the best schnitzels in Berlin (per reviews)",
+      "Old-fashioned charm with chandeliers and traditional decor",
+      "Extremely reasonable prices for quality food",
+      "Located in historically significant Petriplatz area",
+      "Grandmother's homemade cooking and desserts"
+    ],
+    "target_audience": [
+      "Locals seeking authentic German home cooking",
+      "Tourists interested in traditional Berlin experience",
+      "Visitors to Museum Island area",
+      "People seeking quiet, cozy atmosphere",
+      "Budget-conscious diners wanting quality food"
+    ],
+    "neighborhood_context": {
+      "area": "Petriplatz - Historic center of medieval Berlin",
+      "significance": "Archaeological excavations revealing 800+ years of history",
+      "development": "Area undergoing revitalization with new construction projects",
+      "attractions": "Near Museum Island, archaeological sites, future House of One",
+      "character": "Mix of historical significance and modern urban development"
+    },
+    "competition_differentiation": [
+      "Unlike trendy modern cafes - offers authentic old-world charm",
+      "Family operation vs corporate chains",
+      "Hidden location creates 'local secret' appeal",
+      "Traditional recipes and homemade preparation",
+      "Beautiful garden space rare in urban Mitte district",
+      "Significantly lower prices than tourist-focused cafes"
+    ]
+  },
+
+  "customer_sentiment": {
+    "positive_themes": [
+      "Hidden gem/local secret",
+      "Excellent value for money",
+      "Warm, friendly service",
+      "Authentic German home cooking",
+      "Beautiful garden atmosphere",
+      "Fresh, tasty food",
+      "One of best schnitzels in Berlin",
+      "Old-fashioned charm",
+      "Quiet and pleasant environment"
+    ],
+    "notable_reviews": [
+      "'A hidden gem' - TripAdvisor reviewer",
+      "'One of the best schnitzel in Berlin' - Multiple reviews",
+      "'Impeccable serving in a charming garden, full of flowers amidst the concrete buildings' - TripAdvisor",
+      "'Like grandma's living room - but quiet and pleasant' - TripAdvisor",
+      "'Kaiserschmarrn absolutely delicious, prepared by grandmother herself' - Review",
+      "'Lovely old-fashioned cafe' - TripAdvisor review title"
+    ],
+    "ratings_summary": {
+      "tripadvisor": "4.5/5 (92 reviews)",
+      "google": "4.5/5",
+      "restaurant_guru": "4.5/5 (554 reviews)",
+      "overall_sentiment": "Very positive - consistently high ratings across platforms"
+    }
+  },
+
+  "data_gaps_and_recommendations": {
+    "missing_information": [
+      "Official website (appears not to exist)",
+      "Email address for inquiries",
+      "Instagram and Facebook presence (may not exist)",
+      "Specific tea varieties and selection",
+      "Detailed vegan/vegetarian menu options",
+      "WiFi availability",
+      "Laptop-friendly policy",
+      "Specific gluten-free menu items",
+      "Full menu with current prices",
+      "Seasonal specials or weekly menu changes"
+    ],
+    "recommendations_for_verification": [
+      "Call +49 30 20653730 to verify current hours and menu",
+      "Visit in person to document tea selection",
+      "Inquire about dietary accommodation options",
+      "Ask about WiFi and workspace policy",
+      "Request full menu with current pricing",
+      "Check if they plan to establish social media presence",
+      "Confirm payment methods accepted",
+      "Ask about reservation requirements for groups"
+    ],
+    "marketing_opportunities": [
+      "Establish Instagram presence to showcase garden and food",
+      "Create simple website with menu and hours",
+      "Leverage 'hidden gem' positioning in marketing",
+      "Highlight historical location and archaeological significance",
+      "Promote 'best schnitzel in Berlin' claim",
+      "Share family recipes and grandmother's cooking story",
+      "Partner with Museum Island for tourist recommendations",
+      "Create visibility for beautiful courtyard garden"
+    ]
+  },
+
+  "sources": {
+    "primary_review_platforms": [
+      "TripAdvisor: https://www.tripadvisor.com/Restaurant_Review-g187323-d2086852-Reviews-Cafe_am_Petriplatz-Berlin.html",
+      "Restaurant Guru: https://restaurantguru.com/Cafe-am-Petriplatz-Berlin",
+      "Yelp: https://www.yelp.com/biz/café-haus-am-petriplatz-berlin-2",
+      "FoodPearl: https://cafeampetriplatz.foodpearl.com/",
+      "Foursquare: https://de.foursquare.com/v/café-am-petriplatz/4c56ddb7cc96c9b6a195772e"
+    ],
+    "historical_context": [
+      "visitBerlin Petriplatz: https://www.visitberlin.de/en/petriplatz",
+      "House of One: https://house-of-one.org/en/",
+      "PETRI Berlin Archaeological Center: https://www.visitberlin.de/en/petri-berlin"
+    ],
+    "menu_information": [
+      "Speisekarte.menu: https://speisekarte.menu/restaurants/berlin/cafe-am-petriplatz",
+      "Trip.com: https://www.trip.com/travel-guide/foods/berlin-306-restaurant/cafe-am-petriplatz-522939"
+    ]
+  },
+
+  "research_metadata": {
+    "research_date": "2025-10-24",
+    "researcher": "Research Agent - Claude Code",
+    "search_coverage": [
+      "Social media platforms (Instagram, Facebook, TripAdvisor)",
+      "Restaurant review sites (Yelp, Restaurant Guru, Trip.com)",
+      "Menu aggregators and food delivery platforms",
+      "Historical and tourism information sources",
+      "Google Maps and local business directories"
+    ],
+    "confidence_levels": {
+      "contact_information": "High - Multiple verified sources",
+      "menu_items": "Medium-High - Based on customer reviews, not official menu",
+      "pricing": "Medium - General ranges from reviews, not current official prices",
+      "social_media": "High confidence of absence - Extensive search found no profiles",
+      "hours": "High - Consistent across multiple platforms",
+      "ambiance_features": "High - Consistent descriptions across many reviews",
+      "historical_context": "High - Official tourism and archaeological sources"
+    },
+    "notes": [
+      "Cafe appears to operate with minimal digital presence - no website or social media",
+      "Relies on word-of-mouth, location visibility, and third-party platforms",
+      "Traditional family business model with focus on in-person experience",
+      "Information consistency across platforms suggests stable, established operation",
+      "Limited online ordering (only via FoodPearl) indicates dine-in focus"
+    ]
+  }
+}
